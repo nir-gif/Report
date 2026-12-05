@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:52",
+  "generated_at": "2026-12-05 05:07",
   "months": [
     {
       "key": "2026-12",
@@ -139,8 +139,8 @@
       "key": "2026-10",
       "label": "אוקטובר 26",
       "sales": 6482239,
-      "collected": 1657484,
-      "pending_checks": 630665,
+      "collected": 1751103,
+      "pending_checks": 537046,
       "open": 4194090,
       "open_invoices": [
         {
@@ -206,8 +206,8 @@
       "key": "2026-09",
       "label": "ספטמבר 26",
       "sales": 6671350,
-      "collected": 3443137,
-      "pending_checks": 476485,
+      "collected": 3469858,
+      "pending_checks": 449763,
       "open": 2751728,
       "open_invoices": [
         {
@@ -273,8 +273,8 @@
       "key": "2026-08",
       "label": "אוגוסט 26",
       "sales": 7941711,
-      "collected": 7462000,
-      "pending_checks": 267108,
+      "collected": 7466235,
+      "pending_checks": 262873,
       "open": 212603,
       "open_invoices": [
         {
@@ -340,8 +340,8 @@
       "key": "2026-07",
       "label": "יולי 26",
       "sales": 8154640,
-      "collected": 8122020,
-      "pending_checks": 14397,
+      "collected": 8122904,
+      "pending_checks": 13513,
       "open": 18223,
       "open_invoices": [
         {
