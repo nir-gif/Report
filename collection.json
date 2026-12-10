@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09 05:22",
+  "generated_at": "2026-12-10 05:06",
   "months": [
     {
       "key": "2026-12",
       "label": "דצמבר 26",
-      "sales": 1710118,
-      "collected": 74487,
-      "pending_checks": 0,
-      "open": 1635631,
+      "sales": 1827257,
+      "collected": 78144,
+      "pending_checks": 7036,
+      "open": 1742077,
       "open_invoices": [
         {
           "customer": "מתוק וטעים בע\"מ",
@@ -59,22 +59,22 @@
           "open": 45902
         },
         {
-          "customer": "מתוק וטעים בע\"מ",
-          "doc": 85124,
-          "date": "07/12/26",
-          "total": 37288,
-          "open": 37288
+          "customer": "קיי טי יבוא ושיווק בע\"מ",
+          "doc": 85157,
+          "date": "09/12/26",
+          "total": 39648,
+          "open": 39648
         }
       ],
-      "open_invoices_more": 97
+      "open_invoices_more": 103
     },
     {
       "key": "2026-11",
       "label": "נובמבר 26",
       "sales": 7682843,
       "collected": 1390461,
-      "pending_checks": 66272,
-      "open": 6226110,
+      "pending_checks": 79348,
+      "open": 6213034,
       "open_invoices": [
         {
           "customer": "קפוא-זן (2024) בע\"מ",
@@ -133,15 +133,15 @@
           "open": 83958
         }
       ],
-      "open_invoices_more": 295
+      "open_invoices_more": 292
     },
     {
       "key": "2026-10",
       "label": "אוקטובר 26",
       "sales": 6482239,
       "collected": 1872046,
-      "pending_checks": 548298,
-      "open": 4061895,
+      "pending_checks": 552114,
+      "open": 4058079,
       "open_invoices": [
         {
           "customer": "א.מ שרון שיווק (2014) בע\"מ",
@@ -200,15 +200,15 @@
           "open": 58410
         }
       ],
-      "open_invoices_more": 209
+      "open_invoices_more": 208
     },
     {
       "key": "2026-09",
       "label": "ספטמבר 26",
       "sales": 6671350,
       "collected": 5057887,
-      "pending_checks": 405783,
-      "open": 1207680,
+      "pending_checks": 412022,
+      "open": 1201441,
       "open_invoices": [
         {
           "customer": "Hatta Company for ice cream &food",
@@ -267,7 +267,7 @@
           "open": 39261
         }
       ],
-      "open_invoices_more": 69
+      "open_invoices_more": 68
     },
     {
       "key": "2026-08",
