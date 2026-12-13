@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 05:36",
+  "generated_at": "2026-12-13 05:47",
   "months": [
     {
       "key": "2026-12",
@@ -139,8 +139,8 @@
       "key": "2026-10",
       "label": "אוקטובר 26",
       "sales": 6482239,
-      "collected": 1966945,
-      "pending_checks": 457215,
+      "collected": 1995522,
+      "pending_checks": 428638,
       "open": 4058079,
       "open_invoices": [
         {
