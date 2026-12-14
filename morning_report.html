@@ -133,9 +133,9 @@ tr.mr td:first-child{background:#f5f6f8}
 </div>
 <div class="sec">
   <div class="sec-h"><h2>🔴 חריגה מאובליגו</h2></div>
-  <div class="tbl"><table><thead><tr><th style="width:30%;text-align:right">לקוח</th><th style="width:20%">אובליגו מאושר</th><th style="width:20%">חשבוניות פתוחות</th><th style="width:15%">% ניצול</th><th style="width:15%">סכום חריגה</th></tr></thead>
+  <div class="tbl"><table><thead><tr><th style="width:26%;text-align:right">לקוח</th><th style="width:13%">אובליגו מאושר</th><th style="width:13%">חשבוניות פתוחות</th><th style="width:13%">צ'קים שטרם נפרעו</th><th style="width:13%">חשיפה כוללת</th><th style="width:11%">% ניצול</th><th style="width:11%">סכום חריגה</th></tr></thead>
   <tbody id="ob"></tbody></table></div>
-  <div class="note">חשיפה = חשבוניות פתוחות בלבד</div>
+  <div class="note">חשיפה = חשבוניות פתוחות + צ'קים שהתקבלו וטרם הופקדו · "—" באובליגו = לא הוגדרה תקרה ללקוח, ולכן אין חריגה להציג</div>
 </div>
 <div class="loading" id="loadMsg">טוען נתונים...</div>
 
@@ -191,8 +191,13 @@ function renderReport(D){
   document.getElementById('cs').textContent='\u05E1\u05D4"\u05DB \u20AA'+f(fColl.reduce((s,c)=>s+c.t,0));
 
   const fObl=D.obl.filter(o=>!isX(o.n));
-  document.getElementById('to').textContent=fObl.length+' \u05D7\u05D5\u05E8\u05D2\u05D9\u05DD';
-  document.getElementById('os').textContent='\u05E1\u05D4"\u05DB \u05D7\u05E8\u05D9\u05D2\u05D4 \u20AA'+f(fObl.reduce((s,o)=>s+(o.cr>0?(o.oi-o.cr):o.oi),0));
+  // The list mixes two kinds of row, so the card counts the real breaches and
+  // reports total exposure rather than a single "overage" figure.
+  const nBreach=fObl.filter(o=>o.cr>0).length;
+  const nNoLimit=fObl.length-nBreach;
+  document.getElementById('to').textContent=nBreach+' \u05D7\u05D5\u05E8\u05D2\u05D9\u05DD';
+  document.getElementById('os').textContent='\u05D7\u05E9\u05D9\u05E4\u05D4 \u20AA'+f(fObl.reduce((s,o)=>s+o.oi,0))
+    +(nNoLimit?' \u00B7 '+nNoLimit+' \u05DC\u05DC\u05D0 \u05EA\u05E7\u05E8\u05D4':'');
 
   // Sales tabs
   const stb=document.getElementById('stb');stb.innerHTML='';
@@ -261,11 +266,20 @@ function renderReport(D){
 
   // Obligo
   const obEl=document.getElementById('ob');obEl.innerHTML='';
-  fObl.sort((a,b)=>{const oa=a.cr>0?(a.oi-a.cr):a.oi;const ob2=b.cr>0?(b.oi-b.cr):b.oi;return ob2-oa}).forEach(o=>{
-    const pctStr=o.cr>0?(o.oi/o.cr*100).toFixed(0)+'%':'-';
-    const crStr=o.cr>0?'\u20AA'+f(o.cr):'-';
-    const ov=o.cr>0?(o.oi-o.cr):o.oi;
-    obEl.innerHTML+='<tr><td style="text-align:right">'+o.n+'</td><td>'+crStr+'</td><td>\u20AA'+f(o.oi)+'</td><td class="oo">'+pctStr+'</td><td class="oo">\u20AA'+f(ov)+'</td></tr>'});
+  // Customers breaching an approved limit first, then active customers with no
+  // limit set; each group largest first.
+  fObl.sort((a,b)=>{
+    const ga=a.cr>0?1:0, gb=b.cr>0?1:0;
+    if(ga!==gb)return gb-ga;
+    const oa=a.cr>0?(a.oi-a.cr):a.oi, ob2=b.cr>0?(b.oi-b.cr):b.oi;
+    return ob2-oa}).forEach(o=>{
+    const inv=(o.inv!==undefined)?o.inv:o.oi;      // older data files carry no breakdown
+    const chk=o.chk||0;
+    const pctStr=o.cr>0?(o.oi/o.cr*100).toFixed(0)+'%':'\u2014';
+    const crStr=o.cr>0?'\u20AA'+f(o.cr):'\u2014';
+    const ovStr=o.cr>0?'\u20AA'+f(o.oi-o.cr):'\u2014';
+    const chkStr=chk>0?'\u20AA'+f(chk):'\u2014';
+    obEl.innerHTML+='<tr><td style="text-align:right">'+o.n+'</td><td>'+crStr+'</td><td>\u20AA'+f(inv)+'</td><td class="'+(chk>0?'om':'')+'">'+chkStr+'</td><td>\u20AA'+f(o.oi)+'</td><td class="oo">'+pctStr+'</td><td class="oo">'+ovStr+'</td></tr>'});
 }
 
 // ===== Collection vs Sales indicator (independent of month picker) =====
