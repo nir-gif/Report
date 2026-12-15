@@ -133,9 +133,9 @@ tr.mr td:first-child{background:#f5f6f8}
 </div>
 <div class="sec">
   <div class="sec-h"><h2>🔴 חריגה מאובליגו</h2></div>
-  <div class="tbl"><table><thead><tr><th style="width:26%;text-align:right">לקוח</th><th style="width:13%">אובליגו מאושר</th><th style="width:13%">חשבוניות פתוחות</th><th style="width:13%">צ'קים שטרם נפרעו</th><th style="width:13%">חשיפה כוללת</th><th style="width:11%">% ניצול</th><th style="width:11%">סכום חריגה</th></tr></thead>
+  <div class="tbl"><table><thead><tr><th style="width:26%;text-align:right">לקוח</th><th style="width:13%">אובליגו מאושר</th><th style="width:13%">חוב פתוח</th><th style="width:13%">צ'קים שטרם נפרעו</th><th style="width:13%">חשיפה כוללת</th><th style="width:11%">% ניצול</th><th style="width:11%">סכום חריגה</th></tr></thead>
   <tbody id="ob"></tbody></table></div>
-  <div class="note">חשיפה = חשבוניות פתוחות + צ'קים שהתקבלו וטרם הופקדו · "—" באובליגו = לא הוגדרה תקרה ללקוח, ולכן אין חריגה להציג</div>
+  <div class="note">חשיפה = חוב פתוח + צ'קים שהתקבלו וטרם הופקדו · חוב פתוח = חשבוניות פתוחות בניכוי תקבולים שלא שויכו · נספרים מסמכים מ-2025 ואילך בלבד · "—" באובליגו = לא הוגדרה תקרה ללקוח</div>
 </div>
 <div class="loading" id="loadMsg">טוען נתונים...</div>
 
@@ -277,7 +277,8 @@ function renderReport(D){
     const chk=o.chk||0;
     const pctStr=o.cr>0?(o.oi/o.cr*100).toFixed(0)+'%':'\u2014';
     const crStr=o.cr>0?'\u20AA'+f(o.cr):'\u2014';
-    const ovStr=o.cr>0?'\u20AA'+f(o.oi-o.cr):'\u2014';
+    // No approved limit means the whole exposure is the overage.
+    const ovStr='\u20AA'+f(o.cr>0?(o.oi-o.cr):o.oi);
     const chkStr=chk>0?'\u20AA'+f(chk):'\u2014';
     obEl.innerHTML+='<tr><td style="text-align:right">'+o.n+'</td><td>'+crStr+'</td><td>\u20AA'+f(inv)+'</td><td class="'+(chk>0?'om':'')+'">'+chkStr+'</td><td>\u20AA'+f(o.oi)+'</td><td class="oo">'+pctStr+'</td><td class="oo">'+ovStr+'</td></tr>'});
 }
