@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13 05:47",
+  "generated_at": "2026-12-15 07:17",
   "months": [
     {
       "key": "2026-12",
       "label": "דצמבר 26",
-      "sales": 2181934,
-      "collected": 109222,
+      "sales": 2798909,
+      "collected": 156925,
       "pending_checks": 7036,
-      "open": 2065676,
+      "open": 2634948,
       "open_invoices": [
         {
           "customer": "מתוק וטעים בע\"מ",
@@ -17,11 +17,39 @@
           "open": 134520
         },
         {
+          "customer": "גלידן איכות בע\"מ",
+          "doc": 85201,
+          "date": "14/12/26",
+          "total": 79296,
+          "open": 79296
+        },
+        {
+          "customer": "גד גולדנברג",
+          "doc": 85186,
+          "date": "13/12/26",
+          "total": 78057,
+          "open": 78057
+        },
+        {
+          "customer": "אבשלום הראל ובניו 1992 בע\"מ- תמרה",
+          "doc": 85184,
+          "date": "13/12/26",
+          "total": 74804,
+          "open": 74804
+        },
+        {
           "customer": "אבשלום הראל ובניו 1992 בע\"מ- תמרה",
           "doc": 85032,
           "date": "01/12/26",
           "total": 74304,
           "open": 74304
+        },
+        {
+          "customer": "עוצמה שיווק מוצרי צריכה בע\"מ",
+          "doc": 85180,
+          "date": "13/12/26",
+          "total": 71575,
+          "open": 71575
         },
         {
           "customer": "שפיר תעשיות בע\"מ",
@@ -36,45 +64,17 @@
           "date": "03/12/26",
           "total": 66609,
           "open": 66609
-        },
-        {
-          "customer": "פודס שיא בע\"מ",
-          "doc": 85078,
-          "date": "03/12/26",
-          "total": 66275,
-          "open": 66275
-        },
-        {
-          "customer": "כימוקריט בע\"מ",
-          "doc": 85162,
-          "date": "10/12/26",
-          "total": 51684,
-          "open": 51684
-        },
-        {
-          "customer": "מכוורת חקלאית יד מרדכי - אגודה שיתופית חקלאית בע\"מ",
-          "doc": 85111,
-          "date": "06/12/26",
-          "total": 49973,
-          "open": 49973
-        },
-        {
-          "customer": "אלי אברהמי שיווק בע\"מ",
-          "doc": 85055,
-          "date": "01/12/26",
-          "total": 45902,
-          "open": 45902
         }
       ],
-      "open_invoices_more": 119
+      "open_invoices_more": 142
     },
     {
       "key": "2026-11",
       "label": "נובמבר 26",
       "sales": 7682843,
-      "collected": 1390461,
+      "collected": 1393461,
       "pending_checks": 79348,
-      "open": 6213034,
+      "open": 6210034,
       "open_invoices": [
         {
           "customer": "קפוא-זן (2024) בע\"מ",
@@ -139,17 +139,10 @@
       "key": "2026-10",
       "label": "אוקטובר 26",
       "sales": 6482239,
-      "collected": 1995522,
-      "pending_checks": 428638,
-      "open": 4058079,
+      "collected": 2057575,
+      "pending_checks": 560702,
+      "open": 3863962,
       "open_invoices": [
-        {
-          "customer": "א.מ שרון שיווק (2014) בע\"מ",
-          "doc": 84424,
-          "date": "07/10/26",
-          "total": 135001,
-          "open": 135001
-        },
         {
           "customer": "א.ג. טייסטי פוד בע\"מ",
           "doc": 84463,
@@ -198,17 +191,24 @@
           "date": "26/10/26",
           "total": 58410,
           "open": 58410
+        },
+        {
+          "customer": "פרי טרי ובריא בע\"מ (ארומה)",
+          "doc": 84418,
+          "date": "06/10/26",
+          "total": 55342,
+          "open": 55342
         }
       ],
-      "open_invoices_more": 208
+      "open_invoices_more": 203
     },
     {
       "key": "2026-09",
       "label": "ספטמבר 26",
       "sales": 6671350,
-      "collected": 5109302,
-      "pending_checks": 385000,
-      "open": 1177048,
+      "collected": 5263257,
+      "pending_checks": 427552,
+      "open": 980540,
       "open_invoices": [
         {
           "customer": "Hatta Company for ice cream &food",
@@ -216,13 +216,6 @@
           "date": "22/09/26",
           "total": 67201,
           "open": 67201
-        },
-        {
-          "customer": "פרי הבוסתן בע\"מ",
-          "doc": 84121,
-          "date": "07/09/26",
-          "total": 59000,
-          "open": 59000
         },
         {
           "customer": "עבודי פירות קפואים",
@@ -239,20 +232,6 @@
           "open": 51684
         },
         {
-          "customer": "א.מ שרון שיווק (2014) בע\"מ",
-          "doc": 84304,
-          "date": "24/09/26",
-          "total": 41725,
-          "open": 41725
-        },
-        {
-          "customer": "פרי הבוסתן בע\"מ",
-          "doc": 84209,
-          "date": "15/09/26",
-          "total": 40781,
-          "open": 40781
-        },
-        {
           "customer": "עבודי פירות קפואים",
           "doc": 84194,
           "date": "14/09/26",
@@ -265,17 +244,38 @@
           "date": "10/09/26",
           "total": 39261,
           "open": 39261
+        },
+        {
+          "customer": "עבודי פירות קפואים",
+          "doc": 84205,
+          "date": "15/09/26",
+          "total": 39082,
+          "open": 39082
+        },
+        {
+          "customer": "עבודי פירות קפואים",
+          "doc": 84111,
+          "date": "06/09/26",
+          "total": 34279,
+          "open": 34279
+        },
+        {
+          "customer": "עבודי פירות קפואים",
+          "doc": 84303,
+          "date": "24/09/26",
+          "total": 33040,
+          "open": 33040
         }
       ],
-      "open_invoices_more": 66
+      "open_invoices_more": 56
     },
     {
       "key": "2026-08",
       "label": "אוגוסט 26",
       "sales": 7941711,
-      "collected": 7599504,
+      "collected": 7649919,
       "pending_checks": 155669,
-      "open": 186537,
+      "open": 136122,
       "open_invoices": [
         {
           "customer": "Hatta Company for ice cream &food",
@@ -313,28 +313,28 @@
           "open": 15399
         },
         {
-          "customer": "מאפית דוידוביץ ובניו בע\"מ",
-          "doc": 83960,
-          "date": "25/08/26",
-          "total": 12911,
-          "open": 12911
-        },
-        {
-          "customer": "מאפית דוידוביץ ובניו בע\"מ",
-          "doc": 83730,
+          "customer": "ניר וניצן סחר בע\"מ",
+          "doc": 83715,
           "date": "05/08/26",
-          "total": 12911,
-          "open": 12911
+          "total": 6797,
+          "open": 6797
         },
         {
-          "customer": "מאפית דוידוביץ ובניו בע\"מ",
-          "doc": 83826,
-          "date": "13/08/26",
-          "total": 12911,
-          "open": 12911
+          "customer": "אפק אקו בע\"מ",
+          "doc": 83887,
+          "date": "18/08/26",
+          "total": 3186,
+          "open": 3186
+        },
+        {
+          "customer": "צ'ירינה צח סרוסי בע\"מ",
+          "doc": 83780,
+          "date": "11/08/26",
+          "total": 2434,
+          "open": 2434
         }
       ],
-      "open_invoices_more": 8
+      "open_invoices_more": 4
     },
     {
       "key": "2026-07",
