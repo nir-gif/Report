@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15 14:57",
+  "generated_at": "2026-12-15 20:06",
   "months": [
     {
       "key": "2026-12",
       "label": "דצמבר 26",
-      "sales": 2970058,
+      "sales": 2975747,
       "collected": 157311,
       "pending_checks": 7036,
-      "open": 2805711,
+      "open": 2811400,
       "open_invoices": [
         {
           "customer": "מתוק וטעים בע\"מ",
@@ -66,7 +66,7 @@
           "open": 66609
         }
       ],
-      "open_invoices_more": 150
+      "open_invoices_more": 151
     },
     {
       "key": "2026-11",
