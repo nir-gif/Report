@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15 07:17",
+  "generated_at": "2026-12-15 14:06",
   "months": [
     {
       "key": "2026-12",
       "label": "דצמבר 26",
-      "sales": 2798909,
-      "collected": 156925,
+      "sales": 2970058,
+      "collected": 157311,
       "pending_checks": 7036,
-      "open": 2634948,
+      "open": 2805711,
       "open_invoices": [
         {
           "customer": "מתוק וטעים בע\"מ",
@@ -66,7 +66,7 @@
           "open": 66609
         }
       ],
-      "open_invoices_more": 142
+      "open_invoices_more": 150
     },
     {
       "key": "2026-11",
@@ -139,9 +139,9 @@
       "key": "2026-10",
       "label": "אוקטובר 26",
       "sales": 6482239,
-      "collected": 2057575,
+      "collected": 2224734,
       "pending_checks": 560702,
-      "open": 3863962,
+      "open": 3696803,
       "open_invoices": [
         {
           "customer": "א.ג. טייסטי פוד בע\"מ",
@@ -200,7 +200,7 @@
           "open": 55342
         }
       ],
-      "open_invoices_more": 203
+      "open_invoices_more": 198
     },
     {
       "key": "2026-09",
@@ -267,7 +267,7 @@
           "open": 33040
         }
       ],
-      "open_invoices_more": 56
+      "open_invoices_more": 55
     },
     {
       "key": "2026-08",
